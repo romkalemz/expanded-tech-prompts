@@ -4,7 +4,7 @@ This library is public. Anything committed here can be fetched by an agent with 
 
 - Use short kebab-case names (`social-setup`, not `Social Setup`).
 - Add each prompt as `prompts/<name>.md`. Start from [prompts/_template.md](prompts/_template.md).
-- Add a row to the table in [INDEX.md](INDEX.md): name, what it does, and the raw URL `https://raw.githubusercontent.com/romkalemz/expanded-tech-ai/main/prompts/<name>.md`.
+- Add a row to the table in [INDEX.md](INDEX.md): name, what it does, and the raw URL `https://raw.githubusercontent.com/romkalemz/expanded-tech-prompts/main/prompts/<name>.md`.
 - Put reusable multi-step procedures in [skills/](skills/) and generic templates in [context/](context/).
 - Never commit secrets, passwords, tokens, client names, private configuration, or material copied from a private repository.
 

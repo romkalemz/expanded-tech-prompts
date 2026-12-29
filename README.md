@@ -1,4 +1,4 @@
-# expanded-tech-ai
+# expanded-tech-prompts
 
 Public prompts and context for AI agents, from Expanded Tech, a web design and SEO/AI consulting business.
 
@@ -10,7 +10,7 @@ Fetch any file over plain HTTPS. No login and no token.
 
 Tell your agent:
 
-> Go to github.com/romkalemz/expanded-tech-ai and run `<name>`.
+> Go to github.com/romkalemz/expanded-tech-prompts and run `<name>`.
 
 The agent opens [INDEX.md](INDEX.md), finds `<name>`, and follows the prompt at the raw URL in that table. Prompts live in [prompts/](prompts/).
 
